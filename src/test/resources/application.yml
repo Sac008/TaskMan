@@ -1,0 +1,13 @@
+server:
+  port: 8086
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create # create in dev , update in prod
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:file:./appTest

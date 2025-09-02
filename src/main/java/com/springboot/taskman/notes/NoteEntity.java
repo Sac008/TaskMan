@@ -1,5 +1,6 @@
 package com.springboot.taskman.notes;
 
+import com.springboot.taskman.tasks.TaskEntity;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -17,4 +18,8 @@ public class NoteEntity {
     @NonNull
     @Column
     private String text;
+
+    @ManyToOne
+    @JoinColumn(name = "task_id")
+    private TaskEntity task;
 }
